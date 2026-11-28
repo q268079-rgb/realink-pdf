@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realink-pdf"
+version = "0.2.0"
+description = "Offline personal handwriting vector PDF engine with incremental missing-glyph sheets, Chinese/math typesetting, and AI Agent Skill."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.10"
+authors = [
+    {name = "q268079-rgb"}
+]
+keywords = [
+    "handwriting",
+    "vector-pdf",
+    "potrace",
+    "opencv",
+    "makemeahanzi",
+    "chinese-typography",
+    "math-typesetting",
+    "agent-skill",
+    "reportlab",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Printing",
+    "Topic :: Text Processing :: Markup",
+]
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python-headless>=4.8",
+    "Pillow>=10.0",
+    "reportlab>=4.0",
+    "PyMuPDF>=1.23",
+    "jieba>=0.42.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "build>=1.2",
+]
+
+[project.scripts]
+realink = "realink_pdf.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/q268079-rgb/realink-pdf"
+Repository = "https://github.com/q268079-rgb/realink-pdf"
+Issues = "https://github.com/q268079-rgb/realink-pdf/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# User profiles, personal handwriting photos, and local caches (NEVER commit)
+profiles/
+.realink-pdf/
+*.sheet.json
+*.profile/
+output/
+qa/
+tmp/
+*.pdf
+!examples/expected/*.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/

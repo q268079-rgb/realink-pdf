@@ -1,0 +1,25 @@
+{
+  "template_pdf": "sample_form_template.pdf",
+  "title": "Sample Lab Form Overlay",
+  "domain_terms": ["等厚干涉", "空气劈尖", "不确定度"],
+  "fields": [
+    {
+      "page": 1,
+      "x": 92,
+      "y_top": 175,
+      "width": 410,
+      "size": 12.2,
+      "line_height": 25.0,
+      "text": "实验结论：由 $D = \\frac{L\\lambda}{2b}$ 计算得细丝直径 $D = (33.77 \\pm 0.21)\\ \\mu m$ 。"
+    },
+    {
+      "page": 1,
+      "x": 92,
+      "y_top": 245,
+      "width": 410,
+      "size": 11.8,
+      "line_height": 24.0,
+      "text": "误差分析：主要来源于暗纹中心对准偏差与读数显微镜回程误差，已采用单向推进读数法消除。"
+    }
+  ]
+}
