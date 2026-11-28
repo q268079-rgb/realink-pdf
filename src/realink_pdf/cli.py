@@ -20,7 +20,11 @@ from .vectorize import has_potrace_cli, resolve_backend
 
 
 def _print_json(data: dict) -> None:
-    print(json.dumps(data, ensure_ascii=False, indent=2))
+    text = json.dumps(data, ensure_ascii=False, indent=2)
+    try:
+        print(text)
+    except UnicodeEncodeError:
+        print(json.dumps(data, ensure_ascii=True, indent=2))
 
 
 def _cmd_init_assets(args: argparse.Namespace) -> int:

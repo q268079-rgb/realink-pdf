@@ -76,3 +76,16 @@ def test_backend_module_imports_are_free_of_future_warnings():
     for module in pkgutil.iter_modules(realink_pdf.__path__, prefix="realink_pdf."):
         if not module.name.endswith(".__main__"):
             importlib.import_module(module.name)
+
+
+def test_print_json_falls_back_on_cp1252_stdout(monkeypatch):
+    import io
+
+    from realink_pdf.cli import _print_json
+
+    buf = io.BytesIO()
+    wrapper = io.TextIOWrapper(buf, encoding="cp1252")
+    monkeypatch.setattr(sys, "stdout", wrapper)
+    _print_json({"chars": "甲未", "ok": True})
+    wrapper.flush()
+    assert json.loads(buf.getvalue().decode("cp1252")) == {"chars": "甲未", "ok": True}
