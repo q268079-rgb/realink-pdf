@@ -2,6 +2,16 @@
 
 All notable changes to `realink-pdf` are documented in this file.
 
+## [0.2.1] - 2026-12-05
+
+### Fixed / 修复
+- **Non-UTF-8 Console Compatibility (`cli.py`)**: Automatically fall back to ASCII-escaped JSON (`ensure_ascii=True`) when `stdout` uses a non-UTF-8 encoding (e.g., `cp1252` / `gbk` on Windows), with regression test coverage in `tests/test_cli.py` (`37/37 pytest` passing). / 修复在 Windows 等非 UTF-8 控制台编码下输出中文 JSON 时的 `UnicodeEncodeError`，自动回退为 ASCII 转义 JSON 并补齐回归测试。
+
+### CI & Maintenance / 工程与自动化
+- **Automated Tag Release Workflow (`.github/workflows/release.yml`)**: Automatically verifies tag/package version parity, runs `ruff` + `pytest` + CLI smoke check, builds `.whl` and `.tar.gz` distributions, and publishes GitHub Releases on `v*.*.*` tags.
+- **Dependabot Configuration (`.github/dependabot.yml`)**: Added weekly automated dependency update checks for `pip` packages and GitHub Actions.
+- **Documentation (`README.md`, `README.zh-CN.md`)**: Added CI status, latest Release, Python version, and MIT License badges.
+
 ## [0.2.0] - 2026-11-28
 
 ### Added

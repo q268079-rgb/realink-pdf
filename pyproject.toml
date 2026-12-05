@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "realink-pdf"
-version = "0.2.0"
+version = "0.2.1"
 description = "Offline personal handwriting vector PDF engine with incremental missing-glyph sheets, Chinese/math typesetting, and AI Agent Skill."
 readme = "README.md"
 license = "MIT"

@@ -1,5 +1,10 @@
 # realink-pdf
 
+[![CI](https://github.com/q268079-rgb/realink-pdf/actions/workflows/ci.yml/badge.svg)](https://github.com/q268079-rgb/realink-pdf/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/q268079-rgb/realink-pdf)](https://github.com/q268079-rgb/realink-pdf/releases/latest)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Offline personal handwriting vector PDF engine with incremental missing-glyph sheets, Chinese/math typesetting, and AI Agent Skill.**
 
 [简体中文文档 (README.zh-CN.md)](README.zh-CN.md) · [Agent Skill (`SKILL.md`)](skills/realink-pdf/SKILL.md) · [Changelog](CHANGELOG.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md)

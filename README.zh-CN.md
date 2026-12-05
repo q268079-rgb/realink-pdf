@@ -1,5 +1,10 @@
 # realink-pdf
 
+[![CI](https://github.com/q268079-rgb/realink-pdf/actions/workflows/ci.yml/badge.svg)](https://github.com/q268079-rgb/realink-pdf/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/q268079-rgb/realink-pdf)](https://github.com/q268079-rgb/realink-pdf/releases/latest)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **基于 OpenCV + Potrace + MakeMeAHanzi 的个人真笔迹识别与矢量手写排版工具（支持中文、数学公式、PDF 模板叠加与 AI Agent Skill）。**
 
 [English README](README.md) · [Agent Skill (`SKILL.md`)](skills/realink-pdf/SKILL.md) · [更新日志](CHANGELOG.md) · [第三方开源声明](THIRD_PARTY_NOTICES.md)
